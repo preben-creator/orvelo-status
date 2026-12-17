@@ -14,8 +14,8 @@ sites:
   - name: Telefonsekretæren (orvelo-ring)
     url: https://orvelo-ring.preben-m-hilleren.workers.dev/
   - name: ElevenLabs (stemmen til Eva)
-    url: https://api.elevenlabs.io/v1/models
-    expectedStatusCodes: [200, 401]
+    url: https://api.elevenlabs.io/v1/voices
+    expectedStatusCodes: [200]
 
 status-website:
   name: Orvelo status
