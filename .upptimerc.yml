@@ -1,31 +1,41 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+# Upptime for Orvelo: sjekker hvert 5. minutt, lager statusside og åpner en sak (= e-post til deg) når noe er nede.
+owner: preben-creator
+repo: orvelo-status
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  - name: orvelo.no (nettsiden)
+    url: https://orvelo.no/
+    expectedStatusCodes: [200]
+  - name: KI-sekretæren (chat og /lag)
+    url: https://orvelo-sekretar.preben-m-hilleren.workers.dev/helse
+    __dangerous__body_down_if_text_missing: '"ok":true'
+  - name: Chat-boblen på kundenes nettsider
+    url: https://orvelo-sekretar.preben-m-hilleren.workers.dev/chat.js
+  - name: Telefonsekretæren (orvelo-ring)
+    url: https://orvelo-ring.preben-m-hilleren.workers.dev/
+  - name: ElevenLabs (stemmen til Eva)
+    url: https://api.elevenlabs.io/v1/models
+    expectedStatusCodes: [200, 401]
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  name: Orvelo status
+  introTitle: "Driftsstatus for Orvelo"
+  introMessage: "Her ser du om nettsiden, KI-sekretæren og telefonsekretæren Eva virker akkurat nå."
   navbar:
-    - title: Status
-      href: /
-    - title: GitHub
-      href: https://github.com/$OWNER/$REPO
+    - title: orvelo.no
+      href: https://orvelo.no/
+  # Når repoet heter orvelo-status og er offentlig: https://preben-creator.github.io/orvelo-status/
+  baseUrl: /orvelo-status
+  logoUrl: https://orvelo.no/assets/favicon.svg
 
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
+assignees:
+  - preben-creator
+
+workflowSchedule:
+  uptime: "*/5 * * * *"
+  responseTime: "0 23 * * *"
+  graphs: "0 0 * * *"
+  summary: "0 0 * * *"
+  staticSite: "0 1 * * *"
+  updateTemplate: "0 0 * * 0"
+  updates: "0 3 * * 0"
