@@ -77,18 +77,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.elevenlabs.io.ico",
     "slug": "eleven-labs-stemmen-til-eva",
     "status": "up",
-    "uptime": "18.63%",
-    "uptimeDay": "18.63%",
-    "uptimeWeek": "18.63%",
-    "uptimeMonth": "18.63%",
-    "uptimeYear": "18.63%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 109,
     "timeDay": 109,
     "timeWeek": 109,
     "timeMonth": 109,
     "timeYear": 109,
-    "dailyMinutesDown": {
-      "2026-12-17": 1
-    }
+    "dailyMinutesDown": {}
   }
 ]
